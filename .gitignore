@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out/
+schedule.json
+srcdir.txt
+.DS_Store
+*.log
+logs/

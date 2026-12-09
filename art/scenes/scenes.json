@@ -1,0 +1,76 @@
+{
+  "_说明": "每张场景图：bubble 是气泡放哪边（她在另一边），desc 是给小绒看的画面描述，hours/months 是这张图适合的时间（可不写）。 weather 是天气标签（rain 下雨 / snow 下雪 / cold 低于 2°），天气对上时优先用这张；strongHours 表示这个时间段比天气更优先（夜里的睡衣）。",
+  "01-kitchen": {
+    "bubble": "left",
+    "desc": "早上的厨房，阳光照进来，你穿着毛衣捧着一杯热饮",
+    "hours": [
+      5,
+      11
+    ]
+  },
+  "02-cafe": {
+    "bubble": "right",
+    "desc": "下雨天的咖啡馆窗边，你托着脸，桌上一杯咖啡和小蜡烛",
+    "hours": [
+      13,
+      18
+    ],
+    "weather": [
+      "rain"
+    ]
+  },
+  "03-festival": {
+    "bubble": "left",
+    "desc": "傍晚的夏日祭，红灯笼，你穿着浴衣拿着团扇",
+    "months": [
+      7,
+      8
+    ]
+  },
+  "04-winter": {
+    "bubble": "right",
+    "desc": "下雪的冬夜街道，路灯和小彩灯，你围着红围巾戴着手套",
+    "months": [
+      12,
+      1,
+      2
+    ],
+    "weather": [
+      "snow",
+      "cold"
+    ]
+  },
+  "05-exercise": {
+    "bubble": "right",
+    "desc": "阳光下的公园小路，你穿着运动服拿着一瓶水，元气满满",
+    "hours": [
+      6,
+      9
+    ]
+  },
+  "06-night": {
+    "bubble": "right",
+    "desc": "夜里的卧室，台灯亮着，你穿着睡衣抱着书，旁边有只兔子玩偶",
+    "hours": [
+      22,
+      4
+    ],
+    "strongHours": true
+  },
+  "07-library": {
+    "bubble": "left",
+    "desc": "午后的图书馆窗边，你穿着制服在本子上写东西",
+    "hours": [
+      12,
+      17
+    ]
+  },
+  "08-sakura": {
+    "bubble": "right",
+    "desc": "春天的樱花小路，花瓣在飘，你穿着粉色开衫",
+    "months": [
+      3,
+      4
+    ]
+  }
+}

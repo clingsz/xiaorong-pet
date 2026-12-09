@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' file: data:; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="panel" class="hit hidden side-left">
+    <div class="ptop"><span id="clock"></span></div>
+    <div id="wxline"></div>
+    <div id="list"></div>
+  </div>
+  <div id="history" class="hit hidden side-left">
+    <div class="ptop"><span>聊天记录</span><button id="hclose" class="iconbtn">✕</button></div>
+    <div id="hlist"></div>
+  </div>
+  <div id="menu" class="hit hidden side-left">
+    <div id="mrows"></div>
+    <div id="mkeys" class="hidden"></div>
+  </div>
+  <div id="stack">
+    <div id="bubble" class="hit hidden"><span id="btext"></span></div>
+    <div id="chat" class="hit hidden">
+      <input id="msg" type="text" autocomplete="off" spellcheck="false" placeholder="↵ 发送">
+      <button id="more" class="iconbtn">⋯</button>
+    </div>
+  </div>
+  <div id="pet" class="hit"><img id="sprite" draggable="false" alt=""></div>
+  <script src="interact.js"></script>
+  <script src="menu.js"></script>
+  <script src="renderer.js"></script>
+</body>
+</html>

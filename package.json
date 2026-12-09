@@ -1,0 +1,16 @@
+{
+  "name": "xiaomishu",
+  "productName": "小绒",
+  "version": "0.1.0",
+  "description": "晚间小秘书桌宠：小绒",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "pack": "./pack.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.2"
+  }
+}
